@@ -1,3 +1,9 @@
+// DOM - Document Object Model
+let rregjistroBtn = document.getElementById('rregjistroStudentBtn');
+
+// Event Listeners
+rregjistroBtn.addEventListener("click", rregjistroStudentin);
+
 function rregjistroStudentin(event){
     event.preventDefault();
     let fistName = document.getElementById('fName').value;
